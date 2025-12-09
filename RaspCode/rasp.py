@@ -4,8 +4,8 @@ Object-Controlled Robot with Raspberry Pi
 Detects waste objects from camera and controls AUPPBot accordingly
 
 Object Behaviors:
-- Tablet: Turn left
-- Expired Cosmetic: Turn right
+- Tablet: Turn right
+- Expired Cosmetic: Turn left
 - Syringe: Move forward (approach based on distance)
 - Used Battery: Move backward
 """
