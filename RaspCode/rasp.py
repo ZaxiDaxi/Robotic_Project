@@ -185,13 +185,13 @@ class ObjectRobotController:
             box_width = x2 - x1  # distance proxy
             
             # -------- CLASS-BASED ACTIONS --------
-            if detected_label == "Tablet":
+            if detected_label == "Expired_Cosmetic":
                 turn_left(TURN_SPEED)
-                self.current_action = "TURN LEFT (Tablet)"
+                self.current_action = "TURN LEFT (Expired_Cosmetic)"
             
-            elif detected_label == "Expired_Cosmetic":
+            elif detected_label == "Tablet":
                 turn_right(TURN_SPEED)
-                self.current_action = "TURN RIGHT (Cosmetic)"
+                self.current_action = "TURN RIGHT (Tablet)"
             
             elif detected_label == "Syringe":
                 forward(FORWARD_FAST)   # always forward
